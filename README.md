@@ -2,7 +2,7 @@
   <img src="static/images/logo.png" alt="Misinfo Guard Logo" width="180"/>
 </p>
 
-<h1 align="center">Misinfo Guard 🛡️</h1>
+<h1 align="center">Misinfo Guard </h1>
 
 <p align="center">
   <strong>An AI-powered, real-time misinformation detection and fact-checking platform</strong>
@@ -387,5 +387,5 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 ---
 
 <p align="center">
-  Made with ❤️ as a 4th Semester PBL Project
+  Made with ❤️ Thejasvi
 </p>
